@@ -24,10 +24,10 @@
 ### 📝 Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-- 2026.08.08 — [Tiptapを実務で改造して得た6つのカスタマイズパターン](https://zenn.dev/kamihork/articles/59c7f801808b21)
+- 2026.08.09 — [Claude Code の Remote Control を完全自動で繋ぎ直す仕組み](https://note.com/kamihork/n/nb9df86677dc9)
+- 2026.08.08 — [tiptapを実務で改造して得た4つのカスタマイズパターン](https://zenn.dev/kamihork/articles/59c7f801808b21)
 - 2026.08.01 — [Claude Code の Remote Control を完全自動で繋ぎ直す仕組みを作った](https://zenn.dev/kamihork/articles/3835576629df62)
-- 2026.07.16 — [AIエージェントの裏側を見るツールをOSSで公開した話](https://note.com/kamihork/n/nde443df38932)
-- 2026.07.11 — [Claude Code が一晩で200万トークン溶かしたので、フライトレコーダーを作った](https://zenn.dev/kamihork/articles/f70a08364ef151)
-- 2026.07.02 — [Claude Fable 5とループエンジニアリング ── &quot;プロンプトを打たない&quot;時代の公式ガイド要約](https://zenn.dev/kamihork/articles/f0b35d727e03e1)<!-- BLOG-POST-LIST:END -->
+- 2026.07.16 — [AIエージェントの裏側を見るOSS「agentfdr」](https://note.com/kamihork/n/nde443df38932)
+- 2026.07.11 — [Claude Code が一晩で200万トークン溶かしたので、フライトレコーダーを作った](https://zenn.dev/kamihork/articles/f70a08364ef151)<!-- BLOG-POST-LIST:END -->
 
 <sub>Zenn / Qiita / note の新着記事から毎朝自動更新</sub>
