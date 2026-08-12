@@ -24,10 +24,10 @@
 ### 📝 Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- 2026.08.12 — [レシートを撮るだけで割り勘が終わる。カップルの割り勘アプリ「warikaan」がiOS/Android両対応しました！](https://note.com/kamihork/n/nff41b8f6ed90)
 - 2026.08.10 — [entのprivacyでマルチテナントを実現するために工夫したあれこれ](https://zenn.dev/kamihork/articles/ent-privacy-fail-open)
 - 2026.08.10 — [選考対策のための口コミサイト「Honne Job」を個人開発でリリースしました](https://note.com/kamihork/n/nc822e3209362)
 - 2026.08.09 — [Claude Code の Remote Control を完全自動で繋ぎ直す仕組み](https://note.com/kamihork/n/nb9df86677dc9)
-- 2026.08.08 — [tiptapを実務で改造して得た4つのカスタマイズパターン](https://zenn.dev/kamihork/articles/59c7f801808b21)
-- 2026.08.01 — [Claude Code の Remote Control を完全自動で繋ぎ直す仕組みを作った](https://zenn.dev/kamihork/articles/3835576629df62)<!-- BLOG-POST-LIST:END -->
+- 2026.08.08 — [tiptapを実務で改造して得た4つのカスタマイズパターン](https://zenn.dev/kamihork/articles/59c7f801808b21)<!-- BLOG-POST-LIST:END -->
 
 <sub>Zenn / Qiita / note の新着記事から毎朝自動更新</sub>
