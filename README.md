@@ -24,10 +24,10 @@
 ### 📝 Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- 2026.08.25 — [個人開発のiOSアプリを公開して、2週間で11回アップデートを行った](https://note.com/kamihork/n/n9ef236ce1372)
 - 2026.08.18 — [Claude Code の複数セッションを管理する](https://note.com/kamihork/n/n3b528fb08841)
 - 2026.08.17 — [毎回打っていた2段階認証の6桁は、手元で計算できる](https://zenn.dev/kamihork/articles/totp-2fa-auto-login)
 - 2026.08.12 — [レシートを撮るだけで割り勘が終わる。カップルの割り勘アプリ「warikaan」がiOS/Android両対応しました！](https://note.com/kamihork/n/nff41b8f6ed90)
-- 2026.08.10 — [entのprivacyでマルチテナントを実現するために工夫したあれこれ](https://zenn.dev/kamihork/articles/ent-privacy-fail-open)
-- 2026.08.10 — [選考対策のための口コミサイト「Honne Job」を個人開発でリリースしました](https://note.com/kamihork/n/nc822e3209362)<!-- BLOG-POST-LIST:END -->
+- 2026.08.10 — [entのprivacyでマルチテナントを実現するために工夫したあれこれ](https://zenn.dev/kamihork/articles/ent-privacy-fail-open)<!-- BLOG-POST-LIST:END -->
 
 <sub>Zenn / Qiita / note の新着記事から毎朝自動更新</sub>
